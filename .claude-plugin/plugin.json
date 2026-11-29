@@ -1,0 +1,10 @@
+{
+  "name": "sys-monitor",
+  "version": "0.1.0",
+  "description": "A pane showing live CPU, memory, disk, network and top processes",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "ponnusamy-krish"
+  }
+}

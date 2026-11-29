@@ -1,0 +1,13 @@
+{
+  "name": "claude-sys-monitor",
+  "owner": {
+    "name": "ponnusamy-krish"
+  },
+  "plugins": [
+    {
+      "name": "sys-monitor",
+      "source": "./"
+    }
+  ],
+  "description": "A live system resource pane for Claude Code"
+}
